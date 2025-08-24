@@ -1,0 +1,21 @@
+# Node/Next.js
+node_modules/
+.next/
+out/
+dist/
+coverage/
+pnpm-lock.yaml
+yarn.lock
+npm-debug.log*
+pnpm-debug.log*
+*.log
+
+# Env/secretos
+.env
+.env.*
+!.env.example
+
+# Sistema/Editor
+.DS_Store
+Thumbs.db
+.vscode/
